@@ -3,15 +3,16 @@
 Repo config (add this to the packages array) (this will stay in v4):
 ```
 {
-            "name": "Test",
-            "bundleid": "uwu.lrdsnow.test",
-            "author": "Lrdsnow",
-            "description": "Test",
-            "long_description": "Test",
-            "version": "1.0",
-            "icon": "icons/PlaceHolderIcon.png",
-            "banner":"icons/PlaceHolderBanner.png",
-            "path": "pkgs/uwu.lrdsnow.test.purekfd"
+   "name": "Test",
+   "bundleid": "uwu.lrdsnow.test",
+   "author": "Lrdsnow",
+   "description": "Test",
+   "long_description": "Test",
+   "version": "1.0",
+   "icon": "icons/PlaceHolderIcon.png",
+   "banner":"icons/PlaceHolderBanner.png",
+   "path": "pkgs/uwu.lrdsnow.test.purekfd",
+   "screenshots":["icons/PlaceHolderScreenshot.png"]
 }
 ```
 
