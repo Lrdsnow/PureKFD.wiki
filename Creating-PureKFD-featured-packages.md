@@ -13,6 +13,6 @@ In Repo Config:
 ```
 `name:String`: Name of Package (Can be different from the actual package name)\
 `bundleid:String`: Bundle ID of package\
-`banner:String`: Banner picture relative to the repo\
+`banner:String`: Banner picture relative to the repo (Best Resolution for this image is 800x500)\
 `fontcolor:String?`: Color of Name font\
 `showname:Bool?`: Wether to show the name or not
