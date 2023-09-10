@@ -35,5 +35,5 @@ Things with ? (for example showname?) are not required and the repo will work ju
 `name`: The name of the repo\
 `description`: The description for the repo\
 `icon`: Relative path to the icon (ex. icons/RepoIcon.png)\
-`featured?`: [Featured packages for the repo](https://github.com/Lrdsnow/PureKFD/wiki)\
-`packages`: [Required packages for the repo](https://github.com/Lrdsnow/PureKFD/wiki)
+`featured?`: [Featured packages for the repo](https://github.com/Lrdsnow/PureKFD/wiki/Creating-PureKFD-repo-featured)\
+`packages`: [Required packages for the repo](https://github.com/Lrdsnow/PureKFD/wiki/Creating-a-PureKFD-package)
