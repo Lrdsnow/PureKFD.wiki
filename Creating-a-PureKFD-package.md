@@ -7,8 +7,10 @@ Repo config (add this to the packages array) (this will stay in v4):
    "bundleid": "uwu.lrdsnow.test",
    "author": "Lrdsnow",
    "description": "Test",
+   "long_description": "Test",
    "version": "1.0",
    "icon": "icons/PlaceHolderIcon.png",
+   "banner":"icons/PlaceHolderBanner.png",
    "path": "pkgs/uwu.lrdsnow.test.purekfd"
 }
 ```
