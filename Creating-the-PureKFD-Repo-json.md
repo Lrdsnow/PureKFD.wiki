@@ -22,8 +22,10 @@ Things with ? (for example showname?) are not required and the repo will work ju
             "bundleid": "uwu.lrdsnow.test",
             "author": "Lrdsnow",
             "description": "Test",
+            "long_description": "Test",
             "version": "1.0",
             "icon": "icons/PlaceHolderIcon.png",
+            "banner":"icons/PlaceHolderBanner.png",
             "path": "pkgs/uwu.lrdsnow.test.purekfd"
         }
     ]
