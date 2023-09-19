@@ -6,7 +6,7 @@ In Repo Config:
       "name": "Test",
       "bundleid": "uwu.lrdsnow.test",
       "banner": "icons/PlaceHolderBanner.png",
-      "fontcolor":"black",
+      "fontcolor":"#FFFFFF",
       "showname":true
    }
 ],
